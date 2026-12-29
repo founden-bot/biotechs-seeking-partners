@@ -2,6 +2,7 @@
 
 **51 biotech companies said in public since October 5, 2026 that they look for one:** 33 for a partner or a license, 3 for a partner in some countries, and 15 weigh a sale, a merger or another deal. Each entry says what is on offer, how far it is, and links to the company's own words.
 
+- **JPM Week 2027 planning session (Sun, Jan 10, 1:00-1:20 pm PT):** [Register free on Luma](https://luma.com/mf0yqqii) or open the [self-guided workshop materials](https://github.com/founden-bot/jpm-healthcare-conference-2027/tree/main/workshop) (worksheet PDF, coverage CSV, 4-prompt ICS timer) to split overlapping talks and verify Q1 readout/FDA timing wording.
 - [Search the list, with each company's own sentence](https://newscience.ac/biotechs-seeking-partners)
 - [Who weighs a sale or merger, and the reverse mergers of 2026](https://newscience.ac/biotechs-seeking-partners/sale-or-merger)
 - [Who bought which biotech in 2026, and for how much](https://newscience.ac/biotech-acquisitions-2026)
