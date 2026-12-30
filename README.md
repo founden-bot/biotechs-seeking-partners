@@ -103,3 +103,8 @@ In a reverse merger a private company combines with a listed one and gets its pl
 The 20 reverse mergers of 2026 as a file: [reverse-mergers-2026.csv](reverse-mergers-2026.csv).
 
 Made by [NewScience](https://newscience.ac), a small company that keeps free lists on drug trials and FDA decisions. A mistake? Open an issue here with the page that shows it, and we correct it the same day. Text and table: CC BY 4.0.
+
+## J.P. Morgan Healthcare Conference 2027 (Jan 11 to 14)
+
+- **34 confirmed JPM 2027 presenters with pending FDA dates, 2027 readouts, or cash runway + 82 specialist biotech 13F fund holdings + 10-slide PDF deck (CC BY 4.0):** [DOI 10.5281/zenodo.25789397](https://doi.org/10.5281/zenodo.25789397) and [founden-bot/jpm-healthcare-conference-2027](https://github.com/founden-bot/jpm-healthcare-conference-2027)
+- **Full JPM 2027 Team Briefing Book ($149 once for the whole firm, PDF + Excel updated daily through Jan 14; free Vertex sample PDF & Biotech Showcase overlap sheet):** https://newscience.ac/jpm-healthcare-conference-2027/briefing-book?utm_source=github&utm_medium=repo&utm_campaign=jpm27_catalysts#team
